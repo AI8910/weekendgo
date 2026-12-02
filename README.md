@@ -16,10 +16,9 @@ A weekend discovery and itinerary planning prototype for university students.
 - 行程调整：根据天气、预算及人数变化提供可比较的备选方案，用户确认后更新。
 - 组队与打卡：关联行程、记录照片、评分、实际费用与心得。
 - 攻略生成：汇总探索记录，支持复制与图片导出。
-- 响应式界面：适配桌面及移动端，内嵌摄影风格场景图片。
+- 响应式界面：适配桌面及移动端。
 
 ## 技术实现
 
-HTML、CSS、原生 JavaScript、LocalStorage。单文件静态网页，无需安装依赖或配置 API 密钥。
-
+HTML、CSS、原生 JavaScript、LocalStorage。
 当前版本：V2.0.6。
