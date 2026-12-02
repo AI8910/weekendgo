@@ -22,14 +22,4 @@ A weekend discovery and itinerary planning prototype for university students.
 
 HTML、CSS、原生 JavaScript、LocalStorage。单文件静态网页，无需安装依赖或配置 API 密钥。
 
-当前版本：V2.0.6。天气、活动信息和组队均为演示数据；图片为 AI 生成的场景示意。推荐使用规则算法，未调用生成式 AI 服务；组队未接入多人在线数据库。
-
-## 本地运行
-
-下载 `index.html` 并在浏览器打开。也可以使用任意静态 HTTP 服务器运行。
-
-## GitHub Pages 部署
-
-进入 Settings → Pages → Build and deployment，选择 Deploy from a branch，选择 `main` 与 `/ (root)`，点击 Save。完成后以 Pages 设置页面显示的正式地址为准。
-
-原 Netlify 站点独立保留，仓库更新不会自动改变其已发布内容，除非另外配置持续部署。
+当前版本：V2.0.6。
